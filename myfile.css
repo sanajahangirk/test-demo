@@ -1,0 +1,183 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  font-family: Arial, Helvetica, sans-serif;  
+
+
+}
+
+body{
+    height: 100vh;
+    width: 100%;
+
+}
+
+
+header{
+    border: 0.001px  ;
+    background: rgb(250, 249, 249);
+    padding: 20px 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+#one{
+    color: rgb(33, 9, 250);
+    font-size: 25px;
+    font-weight: bold;
+}
+.logo {
+ font-size: 30px;
+ font-weight: 600;
+ text-transform: uppercase;
+ 
+}
+li{
+    display: inline-block;
+    padding-left:50px;
+}
+ul li a{
+    color: rgb(10, 10, 10);
+}
+button{
+    padding-inline: 20px;
+    padding-block: 10px;
+    margin-left: 30px;
+    border-radius: 10px;
+    border: none;
+    background-color: blue;
+    color: white;
+    font-weight: bold;
+}
+button:hover{
+    background-color: rgb(85, 84, 134);
+    cursor: pointer;
+}
+ ul li a:hover{
+    color: rgb(143, 102, 255);
+    border-bottom: 4px solid rgb(76, 0, 255);
+   
+ padding-bottom: 10px; /* Pushes border lower */
+    cursor: pointer; 
+}
+.partone h1{
+    position: absolute;
+    margin-top: 7%;
+    margin-left: 90px;
+    color: aliceblue;
+
+}
+.partone p{
+    position: absolute;
+    margin-top: 14%;
+    margin-left: 90px;
+    color: aliceblue;
+}
+.partone button{
+    position: absolute;
+    margin-top: 18%;
+    margin-left: 90px;
+    color: aliceblue;
+
+}
+.partone img{
+    width:100%;
+    height: 500px;
+}
+.parttow p{
+    padding-top: 18px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 22px;
+    
+}
+.boxone{
+    height: 30%;
+    width: 22%;
+    justify-content: space-between;
+    background: white;
+    box-shadow: 0px 0px 13px 2px rgb(187, 179, 179) ;
+    border-radius: 9px;
+
+    
+}
+.parttow{
+    height: 100%;
+    background-color: beige;
+
+}
+.boxtow{
+    height: 30%;
+    width: 22%;
+    justify-content: space-between;
+    background: white;
+     box-shadow: 0px 0px 13px 2px rgb(187, 179, 179) ;
+     border-radius: 9px;
+
+
+}
+ .boxthree{
+    height: 30%;
+    width: 22%;
+    justify-content: space-between;
+    background: white;
+     box-shadow: 0px 0px 13px 2px rgb(187, 179, 179) ;
+     border-radius: 9px;
+
+} 
+
+.boxone{
+    display: inline-block;
+    margin-left: 7%;
+    text-align: center;
+    margin-top: 30px;
+    
+    
+}
+
+  .boxtow{
+    
+    display: inline-flex;
+     /*ailine-item: center; */
+     text-align: center;
+    margin-left: 7%;
+     margin-top: 30px;
+     
+
+    
+    
+ 
+}
+    
+ 
+.boxthree{
+    display: inline-flex;
+    margin-left: 7%;
+     margin-top: 30px;
+    
+ 
+ 
+}
+.parttow .boxone i, .boxtow i, .boxthree i{
+   
+    font-size: 40px;
+     
+    
+
+} 
+.partone .boxone, .boxtow, .boxthree{
+   disply:flex;
+   flex-direction: column;
+}
+.section{
+    padding: 3rem 5%;
+    text-align: center;
+}
+.section h2{
+    font-size: 1.8rem;
+    maegin-bottom;2
+}
